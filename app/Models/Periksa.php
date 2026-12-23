@@ -15,6 +15,10 @@ class Periksa extends Model
         'biaya_periksa',
     ];
 
+    protected $casts = [
+        'tgl_periksa' => 'datetime',
+    ];
+
     public function daftarPoli()
     {
         return $this->belongsTo(DaftarPoli::class, 'id_daftar_poli');
